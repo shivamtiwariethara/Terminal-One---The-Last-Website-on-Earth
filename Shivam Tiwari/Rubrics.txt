@@ -1,0 +1,43 @@
+Rubrics
+
+Sno. | Rubric Description
+1 The application includes a landing page styled as a terminal interface with a single entry prompt.
+2 The application contains exactly 5 sequential puzzle stages.
+3 Stage 2 is inaccessible until the password for stage 1 has been entered correctly.
+4 Stage 3 is inaccessible until the password for stage 2 has been entered correctly.
+5 Stage 4 is inaccessible until the password for stage 3 has been entered correctly.
+6 Stage 5 is inaccessible until the password for stage 4 has been entered correctly.
+7 Each of the 5 puzzle stages contains exactly one encoded message.
+8 Each of the 5 puzzle stages contains a password input field.
+9 Submitting an incorrect password on a puzzle stage displays an error message.
+10 Submitting an incorrect password on a puzzle stage does not unlock the next stage.
+11 Each of the 5 puzzle stages displays at least one clue asset, such as an image, text file, or audio file.
+12 An ending screen is displayed after stage 5 is marked complete.
+13 The ending screen contains text summarizing the narrative conclusion.
+14 At least 2 of the 5 puzzle stages use a Caesar cipher or ROT13 encoded text clue.
+15 At least 1 of the 5 puzzle stages uses a Base64 encoded string as a clue.
+16 At least 1 of the 5 puzzle stages contains a hidden HTML element that reveals part of the password when the page source is inspected.
+17 At least 1 of the 5 puzzle stages uses an image asset containing text that must be read to obtain a clue.
+18 Each of the 5 puzzle stages has exactly one corresponding password value stored in the SQLite database.
+19 A unique player identifier is generated on a player's first visit to the application.
+20 The database records a timestamp for when each puzzle stage is unlocked for a player.
+21 The database records a timestamp for when each puzzle stage is completed by a player.
+22 An achievement badge is awarded when a player completes all 5 puzzle stages.
+23 An achievement badge is awarded when a player completes any single stage in under 2 minutes.
+24 A progress page displays the status of each of the 5 stages as complete, in progress, or locked.
+25 An achievements page displays badges that the player has earned.
+26 An achievements page displays badges that the player has not yet earned.
+27 The leaderboard displays the top 10 players ranked by total completion time from fastest to slowest.
+28 The leaderboard displays a player display name for each entry.
+29 The leaderboard displays a total completion time for each entry.
+30 The leaderboard displays a completion date for each entry.
+31 The leaderboard updates automatically after a player completes stage 5.
+32 A player can set a display name before their result appears on the leaderboard.
+33 The administration panel requires a single shared admin password before displaying any stage data.
+34 The administration panel displays a list of all 5 puzzle stages.
+35 The list of puzzle stages in the administration panel includes each stage's title.
+36 The list of puzzle stages in the administration panel includes each stage's order number.
+37 The list of puzzle stages in the administration panel includes each stage's password value.
+38 The administration panel provides a form for editing a stage's title.
+39 The administration panel provides a form for editing a stage's clue text.
+40 The administration panel provides a form for editing a stage's password value.

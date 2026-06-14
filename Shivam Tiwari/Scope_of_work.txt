@@ -1,0 +1,41 @@
+Scope of Work
+
+Project Description
+This phase delivers the first playable build of Terminal One: a browser based puzzle game presented as the last surviving website following a global network collapse. The build includes five sequential puzzle stages, a progress and achievement system, a leaderboard, and an administration panel for managing puzzle content.
+
+In Scope
+• A landing page presenting the game premise as a recovered terminal interface
+• Five sequential puzzle stages, each unlocked only after the previous stage's password is entered correctly
+• Encoded clue content across the five stages, including Caesar cipher or ROT13 text, a Base64 encoded string, a hidden HTML element clue, and an image with embedded text
+• An ending screen shown after the fifth stage is completed
+• A player progress page showing the status of each stage as locked, in progress, or complete
+• An achievements page showing badges for completing all stages and for completing any stage in under two minutes
+• A leaderboard showing the ten fastest completions with display name, total time, and completion date
+• A password protected administration panel for editing stage titles, clue text, and password values
+• A responsive layout supporting desktop and mobile browsers
+• A database schema and seed script for all required data
+• Setup and run documentation
+
+Out of Scope
+• Native mobile applications for iOS or Android
+• Real time multiplayer features or chat between players
+• Payment, donation, or subscription functionality
+• Third party social login or account systems
+• Cloud hosted database services
+• Additional puzzle stages beyond the five described in this scope
+
+Deliverables Summary
+The following items are delivered as part of this engagement. Full specifications for each item are provided in the Asset Requirements document.
+Sno. | Deliverable | Description
+1 | Source code repository | Complete frontend and backend application as a single archive
+2 | Puzzle stage content |
+Clue text, encoded messages, and passwords for five stages
+3 | Progress and achievements system | Player facing progress and achievements pages
+4 | Leaderboard | Top ten completion ranking by total time
+5 | Administration panel | Password protected stage editor
+6 | Database schema and seed script | Creates and populates all required tables
+7 | Setup documentation |Instructions for installing, building, and running the application
+8 | Clue asset files | Image, text, and audio assets used by the puzzle stages
+ 
+Project Outcome
+On completion, the project provides a working puzzle website that a visitor can play through from start to finish, an administration area for the studio team to update puzzle content, and documentation sufficient for the studio's technical staff to install and run the application independently.

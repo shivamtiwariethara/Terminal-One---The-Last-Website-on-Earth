@@ -1,0 +1,24 @@
+Project Overview
+Document: Terminal One - The Last Website on Earth
+
+Project Purpose
+Terminal One Interactive is producing an interactive browser game that presents itself as the sole surviving website on the internet after a global network collapse. The purpose of this engagement is to deliver the first playable build of this concept, in which the website itself functions as the game world rather than a conventional marketing or informational site.
+
+Product Summary
+The product is a responsive web application containing a sequence of five puzzle stages. Each stage presents the player with an encoded message that, once decoded, reveals a password required to progress to the following stage. The application tracks each player's progress, awards achievement badges for specific milestones, and ranks completed runs on a leaderboard. A separate administration area allows the studio team to manage stage content without code changes.
+
+Target Audience
+• Players who enjoy alternate reality games, escape room style puzzles, and cipher based challenges
+• Visitors arriving from Terminal One Interactive's existing community channels seeking a new interactive experience
+• Internal studio staff who will use the administration area to update puzzle content between releases
+
+Core Functionality
+1. A landing page styled as a terminal interface that introduces the premise and starting prompt
+2. Five sequential puzzle stages, each gated by a password derived from an encoded clue
+3. A progress page showing which stages are locked, in progress, or complete
+4. An achievements page displaying badges earned for completing all stages and for fast completions
+5. A leaderboard ranking the ten fastest completions by total time
+6. An administration panel, protected by a shared password, for editing stage content
+
+Document Purpose
+This overview accompanies the Scope of Work, Asset Requirements (PRD), Instructions, and Rubrics documents for this project. It is intended to give any reader a concise, non-technical introduction to what is being built and why, before reviewing the detailed requirements in the related documents.
